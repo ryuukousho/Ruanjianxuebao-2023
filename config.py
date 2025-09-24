@@ -1,0 +1,15 @@
+import  argparse
+
+args = argparse.ArgumentParser()
+args.add_argument('--dataset', type=str, default='YAGO')
+args.add_argument('--time-stamp', type=int, default=1)
+args.add_argument("--gpu", type=int, default=0, help="gpu")
+args.add_argument('--batch-size', type=int, default=100000)
+args.add_argument('--raw', action='store_true', default=False)
+args.add_argument('--entity', type=str, default='subject')
+args.add_argument('--his-len', type=int, default=3)
+args.add_argument('--current', action='store_true', default=False)
+args.add_argument('--ent-prediction', action='store_true', default=False)
+args.add_argument('--rel-prediction', action='store_true', default=False)
+args = args.parse_args()
+print(args)
